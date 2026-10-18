@@ -191,6 +191,19 @@ Based on the analysis, ConnectaTel could consider the following actions:
 - strengthen data quality controls before future analysis and reporting
 - monitor extreme usage customers separately, since they may represent strategic revenue opportunities
 
+## Tools and Skills
+
+- **Python and Pandas:** explored three CSV datasets, reviewed missing values, cleaned customer records, joined customer-level aggregates, and summarized usage behavior.
+- **NumPy:** applied conditional logic to create age and usage-intensity groups.
+- **Matplotlib and Seaborn:** created histograms, count plots, and boxplots to compare usage patterns, plans, and customer segments.
+- **Descriptive Statistics and IQR:** interpreted distributions and interquartile-range outlier thresholds instead of automatically discarding unusual customers.
+- **Customer and Marketing Analytics:** translated service usage into opportunities for plan differentiation, customer retention, and potential upselling.
+- **Data Quality:** distinguished invalid values (such as `-999` ages and `?` cities) from structurally missing call/message attributes.
+
+## Professional Value
+
+This case demonstrates a reproducible **Python data-analysis workflow**: quality assessment, cleaning, aggregation from individual service events to customer profiles, descriptive analysis, visualization, and segmentation. For a **Data Analyst or Marketing Data Analyst** role, it shows how I connect trustworthy data preparation with commercial questions about customer behavior and plan design. The analysis identifies **potential** commercial opportunities; it does not measure actual customer lifetime value or prove that a specific campaign will increase retention.
+
 ## Personal Voice & Learning
 
 - I learned that an **outlier should not automatically be treated as an error**.
@@ -221,3 +234,16 @@ connectatel-telecom-analysis/
 - `README.md`: Project overview, analytical workflow, key findings, and business recommendations.
 - `datasets/`: Source datasets used in the analysis: plans.csv, users_latam.csv, and usage.csv.
 - `images/`: Selected visualizations displayed in this README.
+
+## Reproducibility Note
+
+The three original CSV datasets are available in `datasets/`, and the complete analysis is documented in `connectatel-telecom-analysis.ipynb`.
+
+To reproduce the analysis:
+
+1. Open the notebook in JupyterLab, Jupyter Notebook, or Google Colab with Python 3.
+2. Ensure the environment has **pandas, NumPy, Matplotlib, and Seaborn** installed.
+3. Execute the cells in order. The data-loading cell currently reads CSVs from the public `portfolio-polish/datasets/` URLs on GitHub, so an internet connection is needed for that configuration. To work offline or after merging branches, change `base_url` to the corresponding local `datasets/` directory or updated branch URL.
+4. Review the notebook outputs. The three PNG files embedded above provide a static preview without requiring Python.
+
+No secret credentials are required by the published data-loading cell. The documented segmentation thresholds are project-defined exploratory rules, not a trained machine-learning classifier.
